@@ -1,0 +1,17 @@
+# Screenshots Directory
+
+This directory will contain project screenshots for the GitHub repository.
+
+## Required Screenshots:
+1. desktop-main.png (1920x1080) - Main interface
+2. desktop-3d-comparison.png (1920x1080) - 3D comparison view
+3. mobile-interface.png (375x812) - Mobile interface
+4. size-customization.gif (1200x800) - Size adjustment demo
+5. multi-language.gif (1200x600) - Language switching demo
+
+## Guidelines:
+- Use high resolution for clarity
+- Show realistic, meaningful comparisons
+- Include branding and UI elements
+- Compress for web without losing quality
+- Use consistent visual style

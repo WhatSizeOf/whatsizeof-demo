@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatSizeOf - Basic Usage Example</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: #f8fafc;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #1e293b;
+            margin-bottom: 20px;
+        }
+        .demo-embed {
+            width: 100%;
+            height: 600px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            padding: 20px;
+            background: #f1f5f9;
+            border-radius: 8px;
+        }
+        .feature-title {
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 10px;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: background 0.2s;
+            margin: 10px 10px 10px 0;
+        }
+        .cta-button:hover {
+            background: #2563eb;
+        }
+        .secondary-button {
+            background: #6b7280;
+        }
+        .secondary-button:hover {
+            background: #4b5563;
+        }
+        .comparison-examples {
+            background: #fef3c7;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .example-link {
+            display: inline-block;
+            background: white;
+            padding: 8px 16px;
+            margin: 5px;
+            border-radius: 4px;
+            text-decoration: none;
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .example-link:hover {
+            background: #fef3c7;
+        }
+        code {
+            background: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'SF Mono', Monaco, 'Inconsolata', monospace;
+        }
+        .responsive-note {
+            background: #ecfdf5;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 WhatSizeOf - Interactive Size Comparison</h1>
+        
+        <p>This example demonstrates how to integrate WhatSizeOf into your webpage or reference it for size comparison needs.</p>
+
+        <!-- Embedded Demo -->
+        <h2>🌐 Live Application</h2>
+        <iframe 
+            src="https://www.whatsizeof.com/en" 
+            class="demo-embed"
+            title="WhatSizeOf Interactive Demo"
+            allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking"
+            sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts">
+        </iframe>
+
+        <!-- Quick Start Guide -->
+        <h2>🚀 Quick Start</h2>
+        <ol>
+            <li><strong>Visit the Application:</strong> <a href="https://www.whatsizeof.com/en" target="_blank">whatsizeof.com</a></li>
+            <li><strong>Select Objects:</strong> Choose any two objects from the extensive library</li>
+            <li><strong>Compare:</strong> View them side-by-side in interactive 3D</li>
+            <li><strong>Customize:</strong> Adjust dimensions and switch viewing modes</li>
+            <li><strong>Share:</strong> Generate shareable links for specific comparisons</li>
+        </ol>
+
+        <!-- Feature Overview -->
+        <h2>✨ Key Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-title">🎮 Interactive 3D</div>
+                <p>Rotate, zoom, and explore objects from every angle using WebGL-powered 3D visualization.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">📚 100+ Objects</div>
+                <p>Extensive library including electronics, furniture, sports equipment, and everyday items.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">📏 Accurate Dimensions</div>
+                <p>All objects modeled with real-world measurements and proper scale relationships.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">🌍 Multi-Language</div>
+                <p>Full support for English and German with automatic language detection.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">📱 Mobile Optimized</div>
+                <p>Responsive design with touch controls optimized for mobile devices.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">⚡ High Performance</div>
+                <p>Optimized rendering with lazy loading and automatic quality scaling.</p>
+            </div>
+        </div>
+
+        <!-- Popular Comparisons -->
+        <div class="comparison-examples">
+            <h3>🔥 Try These Popular Comparisons:</h3>
+            <a href="https://www.whatsizeof.com/en/compare/iphone-15-vs-credit-card" class="example-link" target="_blank">📱 iPhone 15 vs Credit Card</a>
+            <a href="https://www.whatsizeof.com/en/compare/single-bed-vs-double-bed" class="example-link" target="_blank">🛏️ Single vs Double Bed</a>
+            <a href="https://www.whatsizeof.com/en/compare/basketball-vs-soccer-ball" class="example-link" target="_blank">⚽ Basketball vs Soccer Ball</a>
+            <a href="https://www.whatsizeof.com/en/compare/pizza-large-vs-pizza-medium" class="example-link" target="_blank">🍕 Large vs Medium Pizza</a>
+            <a href="https://www.whatsizeof.com/en/compare/macbook-pro-vs-ipad-pro" class="example-link" target="_blank">💻 MacBook vs iPad Pro</a>
+        </div>
+
+        <!-- Integration Examples -->
+        <h2>🔗 Integration Examples</h2>
+        
+        <h3>Direct Link Integration</h3>
+        <p>Link directly to specific comparisons:</p>
+        <code>https://www.whatsizeof.com/en/compare/object1-vs-object2</code>
+
+        <h3>Iframe Embedding</h3>
+        <p>Embed the tool directly in your webpage:</p>
+        <pre><code>&lt;iframe 
+    src="https://www.whatsizeof.com/en" 
+    width="800" 
+    height="600"
+    title="Size Comparison Tool"&gt;
+&lt;/iframe&gt;</code></pre>
+
+        <h3>URL Parameters</h3>
+        <p>Customize the experience with URL parameters:</p>
+        <ul>
+            <li><code>?theme=dark</code> - Force dark theme</li>
+            <li><code>?units=imperial</code> - Set unit system</li>
+            <li><code>?view=2d</code> - Start in 2D mode</li>
+            <li><code>?lang=de</code> - Force German language</li>
+        </ul>
+
+        <!-- Use Cases -->
+        <h2>🎯 Use Cases</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-title">🛒 E-commerce</div>
+                <p>Help customers visualize product dimensions before purchase. Reduce returns and increase satisfaction.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">🏠 Interior Design</div>
+                <p>Plan room layouts and furniture placement. Visualize space requirements for appliances.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">📚 Education</div>
+                <p>Teach geometry and spatial reasoning. Visual learning aids for mathematics and physics.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-title">🏭 Product Development</div>
+                <p>Compare competitor sizes. Visualize prototypes and communicate requirements to teams.</p>
+            </div>
+        </div>
+
+        <!-- Mobile Responsiveness -->
+        <div class="responsive-note">
+            <strong>📱 Mobile Optimized:</strong> This application works seamlessly on all devices. On mobile, tap and drag to rotate, pinch to zoom, and use two fingers to pan around objects.
+        </div>
+
+        <!-- Call to Action -->
+        <h2>🚀 Get Started</h2>
+        <p>Ready to start comparing? Choose your preferred way to access the tool:</p>
+        
+        <a href="https://www.whatsizeof.com/en" class="cta-button" target="_blank">🌐 Open Full Application</a>
+        <a href="https://www.whatsizeof.com/de" class="cta-button secondary-button" target="_blank">🇩🇪 Deutsche Version</a>
+
+        <!-- Support -->
+        <h2>🆘 Need Help?</h2>
+        <p>If you need assistance or have questions:</p>
+        <ul>
+            <li>📚 <a href="https://www.whatsizeof.com/en/help" target="_blank">Help Center</a> - Complete usage guide</li>
+            <li>💬 <a href="https://www.whatsizeof.com/en/contact" target="_blank">Contact Support</a> - Get in touch with our team</li>
+            <li>📖 <a href="https://www.whatsizeof.com/en/blog" target="_blank">Blog</a> - Tips and size comparison guides</li>
+        </ul>
+
+        <!-- Footer -->
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #e2e8f0;">
+        <p style="text-align: center; color: #6b7280; font-size: 14px;">
+            Built with ❤️ using React, Three.js, and Next.js<br>
+            <a href="https://www.whatsizeof.com" style="color: #3b82f6;">WhatSizeOf.com</a> - 
+            Interactive Size Comparison Tool
+        </p>
+    </div>
+
+    <!-- Analytics (Example) -->
+    <script>
+        // Track example page views
+        if (typeof gtag !== 'undefined') {
+            gtag('event', 'page_view', {
+                page_title: 'Basic Usage Example',
+                page_location: window.location.href,
+                content_group1: 'Examples'
+            });
+        }
+    </script>
+</body>
+</html>
